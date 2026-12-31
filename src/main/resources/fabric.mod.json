@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "phora",
+  "version": "1.0.0",
+  "name": "Momento Phora",
+  "authors": ["Axiom Studio"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.axiomstudio.phora.PhoraMod"],
+    "client": ["com.axiomstudio.phora.PhoraClient"]
+  },
+  "mixins": ["phora.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}
